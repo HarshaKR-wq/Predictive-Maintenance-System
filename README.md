@@ -106,6 +106,25 @@ The application provides an interactive interface for uploading engine datasets 
 - **RUL Distribution:** Visualizes predicted remaining useful life across engines.
 - **Engine Status Distribution:** Displays the proportion of engines in each health category.
 - **Download Results:** Export prediction results as a CSV file, including the currently selected category.
+## 📸 Dashboard Preview
+
+### 1. Dataset Upload
+
+Upload the NASA FD001 dataset to generate engine-level Remaining Useful Life predictions.
+
+![Dashboard Upload](images/dashboard_update.png)
+
+### 2. RUL Overview and Engine Health Monitoring
+
+Monitor engine health through key performance indicators and interactive Critical, Warning, and Healthy engine categories.
+
+![RUL Overview](images/dashboard_overview.png)
+
+### 3. Engine Analytics and Visualizations
+
+Explore predicted RUL distribution, engine health distribution, and detailed engine prediction results.
+
+![Dashboard Analytics](images/dashboard_analytics.png)
 
 ### Engine Health Classification
 
