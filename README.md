@@ -112,7 +112,7 @@ The application provides an interactive interface for uploading engine datasets 
 
 Upload the NASA FD001 dataset to generate engine-level Remaining Useful Life predictions.
 
-![Dashboard Upload](images/dashboard_update.png)
+![Dashboard Upload](images/dashboard_upload.png)
 
 ### 2. RUL Overview and Engine Health Monitoring
 
